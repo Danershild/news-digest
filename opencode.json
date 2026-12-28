@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permissions": [
+    { "action": "edit", "resource": "**", "effect": "deny" },
+    { "action": "shell", "resource": "**", "effect": "deny" }
+  ],
+  "mcp": {
+    "hex": {
+      "enabled": false
+    },
+    "EDT.MCP": {
+      "enabled": false
+    },
+    "unica": {
+      "enabled": false
+    },
+    "testpilot": {
+      "enabled": false
+    },
+    "bsl-analyzer": {
+      "enabled": false
+    },
+    "mcp-1c": {
+      "enabled": false
+    }
+  }
+}

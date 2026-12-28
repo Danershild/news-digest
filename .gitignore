@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+digest.log
+last_digest.txt
+.digest-prompt.tmp.txt
+.freebuff/
+*.rar

@@ -1,0 +1,21 @@
+{
+  "harness": "opencode",
+  "timeout_seconds": 900,
+  "harnesses": {
+    "opencode": {
+      "command": "opencode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "args": ["--archived", "--auto"]
+    },
+    "zcode": {
+      "command": "zcode",
+      "model": "",
+      "args": ["--disallowed-tools", "Edit Write Bash"]
+    },
+    "capy": {
+      "command": "capy",
+      "model": "",
+      "args": []
+    }
+  }
+}
